@@ -22,6 +22,7 @@ export default function ReferenceFooter() {
       <div className="ref-footer-engage">
         <div className="ref-footer-engage-item"><span>SPONSOR</span><a href="https://toniadreal.github.io/sponsor/" target="_blank" rel="noreferrer">Sponsor this portfolio — one slot, portfolio footer $50/mo founding price <span aria-hidden="true">↗</span></a></div>
         <div className="ref-footer-engage-item"><span>ENGAGE</span><a href="https://toniadreal.github.io/" target="_blank" rel="noreferrer">Freelance &amp; engagements — Toni Adreal <span aria-hidden="true">↗</span></a></div>
+        <div className="ref-footer-engage-item"><span>FEATURED</span><a href="https://cheotseon.com/expo/booth/entry-my2qknxe-niup1?utm_source=creator&utm_medium=email&utm_campaign=approval&ref=creator-1138" target="_blank" rel="noreferrer"><img src="https://cheotseon.com/api/expo/badge?slug=entry-my2qknxe-niup1" alt="Featured on Cheotseon (첫선) — VerifyGate PR" height={36} /></a><a href="https://cheotseon.com/expo/cert/CS-R1-E1047" target="_blank" rel="noreferrer">VerifyGate PR · Cheotseon Round 1 certificate CS-R1-E1047 <span aria-hidden="true">↗</span></a></div>
       </div>
       <div className="ref-footer-bottom">
         <div className="ref-footer-credit"><span>© {new Date().getFullYear()} Toni Adreal</span><span>Design. Build. Keep learning.</span></div>
